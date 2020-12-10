@@ -78,3 +78,11 @@ UF3A4-WordPress
 
 ![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura16.PNG)
 
+
+14. Establecemos los privilegios y ya podemos continuar con la instalación de WordPress:
+
+
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura18.PNG)
+
+
+* Instalar WordPress:
