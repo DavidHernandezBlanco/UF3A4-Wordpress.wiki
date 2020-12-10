@@ -27,30 +27,53 @@ UF3A4-WordPress
 5. Empieza a instalar XAMPP:
 
 
-
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura5.PNG)
 
 
 6. Si salta el firewall, permitimos el acceso para que no bloquee algunas características:
 
 
-
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura6.PNG)
 
 
 7. Se completa la instalación y finalizamos:
 
 
-
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura7.PNG)
 
 
 8. Se abrirá el panel de control automáticamente y seleccionamos los servicios: Apache y MySQL
 
 
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura9.PNG)
 
 
-
-9. Ahora pondremos en nuestro navegador escribir localhost y nos aparece esta ventana donde podemos configurar XAMPP:
+9. Ahora en nuestro navegador podemos escribir localhost y nos aparece esta ventana donde podemos configurar XAMPP:
  
 
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura10.PNG)
 
 
+10. Para configurar XAMPP pulsamos en la parte derecha arriba de la ventana donde pone phpMyAdmin:
+
+
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura11.PNG)
+
+
+11. Creamos una nueva base de datos llamada wordpress:
+
+
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura12.PNG)
+
+
+12. Donde nos debe salir en la tabla de bases de datos:
+
+
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura15.PNG)
+
+
+13.Después de haber crear la base de datos debemos seleccionar una serie de privilegios:
+
+
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura16.PNG)
 
