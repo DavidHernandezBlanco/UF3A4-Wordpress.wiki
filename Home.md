@@ -15,7 +15,7 @@ UF3A4-WordPress
 3. Seleccionamos la carpeta donde quieres que inicie la instalación:
 
 
-
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura3.PNG)
 
 
 4. Nos sale una ventana para instalar otra aplicaciones, no seleccionamos la casilla y seguimos adelante:
