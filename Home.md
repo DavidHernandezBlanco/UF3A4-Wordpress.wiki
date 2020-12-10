@@ -1,79 +1,80 @@
 UF3A4-WordPress
 * Instalar XAMPP:
-1. Descargamos desde la página oficial y accedemos al instalador:
+
+**1. Descargamos desde la página oficial y accedemos al instalador:**
 
 
-**![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura1.PNG)**
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura1.PNG)
 
 
-2. Solo utilizaremos unas opciones de las establecidas por defecto:
+**2. Solo utilizaremos unas opciones de las establecidas por defecto:**
 
 
-![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura2.PNG)
+**![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura2.PNG)**
 
 
-3. Seleccionamos la carpeta donde quieres que inicie la instalación:
+**3. Seleccionamos la carpeta donde quieres que inicie la instalación:**
 
 
-![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura3.PNG)
+**![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura3.PNG)**
 
 
-4. Nos sale una ventana para instalar otra aplicaciones, no seleccionamos la casilla y seguimos adelante:
+**4. Nos sale una ventana para instalar otra aplicaciones, no seleccionamos la casilla y seguimos adelante:**
 
 
-![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura17.PNG)
+**![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura17.PNG)**
 
 
-5. Empieza a instalar XAMPP:
+**5. Empieza a instalar XAMPP:**
 
 
-![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura5.PNG)
+**![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura5.PNG)**
 
 
-6. Si salta el firewall, permitimos el acceso para que no bloquee algunas características:
+**6. Si salta el firewall, permitimos el acceso para que no bloquee algunas características:**
 
 
-![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura6.PNG)
+**![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura6.PNG)**
 
 
-7. Se completa la instalación y finalizamos:
+**7. Se completa la instalación y finalizamos:**
 
 
-![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura7.PNG)
+**![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura7.PNG)**
 
 
-8. Se abrirá el panel de control automáticamente y seleccionamos los servicios: Apache y MySQL
+**8. Se abrirá el panel de control automáticamente y seleccionamos los servicios: Apache y MySQL**
 
 
-![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura9.PNG)
+**![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura9.PNG)**
 
 
-9. Ahora en nuestro navegador podemos escribir localhost y nos aparece esta ventana donde podemos configurar XAMPP:
+**9. Ahora en nuestro navegador podemos escribir localhost y nos aparece esta ventana donde podemos configurar XAMPP:**
  
 
-![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura10.PNG)
+**![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura10.PNG)**
 
 
-10. Para configurar XAMPP pulsamos en la parte derecha arriba de la ventana donde pone phpMyAdmin:
+**10. Para configurar XAMPP pulsamos en la parte derecha arriba de la ventana donde pone phpMyAdmin:**
 
 
-![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura11.PNG)
+**![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura11.PNG)**
 
 
-11. Creamos una nueva base de datos llamada wordpress:
+**11. Creamos una nueva base de datos llamada wordpress:**
 
 
-![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura12.PNG)
+**![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura12.PNG)**
 
 
-12. Donde nos debe salir en la tabla de bases de datos:
+**12. Donde nos debe salir en la tabla de bases de datos:**
 
 
-![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura15.PNG)
+**![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura15.PNG)**
 
 
-13.Después de haber crear la base de datos debemos seleccionar una serie de privilegios:
+**13.Después de haber crear la base de datos debemos seleccionar una serie de privilegios:**
 
 
-![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura16.PNG)
+**![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura16.PNG)**
 
