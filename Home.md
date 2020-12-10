@@ -21,7 +21,7 @@ UF3A4-WordPress
 4. Nos sale una ventana para instalar otra aplicaciones, no seleccionamos la casilla y seguimos adelante:
 
 
-
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Captura17.PNG)
 
 
 5. Empieza a instalar XAMPP:
