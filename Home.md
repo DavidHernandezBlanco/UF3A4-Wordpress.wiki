@@ -87,8 +87,10 @@ UF3A4-WordPress
 
 * Instalar WordPress:
 
-1. Descargamos WordPress desde la página oficial y accedemos al instalador:
+1. Descargamos WordPress desde la página oficial y se instala una carpeta comprimida.
 
 
 ![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/WordPress1.PNG)
 
+
+2. 
