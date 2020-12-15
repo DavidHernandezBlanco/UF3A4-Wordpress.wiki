@@ -90,5 +90,5 @@ UF3A4-WordPress
 1. Descargamos WordPress desde la página oficial y accedemos al instalador:
 
 
-
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/WordPress1.PNG)
 
