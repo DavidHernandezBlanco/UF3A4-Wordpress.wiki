@@ -87,6 +87,8 @@ UF3A4-WordPress
 
 * Instalar WordPress:
 
+1. Descargamos WordPress desde la página oficial y accedemos al instalador:
+
 
 
 
