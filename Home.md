@@ -93,4 +93,28 @@ UF3A4-WordPress
 ![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/WordPress1.PNG)
 
 
-2. 
+2. Antes de todo hay que iniciar XAMPP, copiar la carpeta descomprimida donde hemos instalado XAMPP anteriormente y pegarla en htdocs:
+
+
+
+
+
+3. Una vez pegada la carpeta escribimos en nuestro navegador localhost/wordpress, que es el nombre del proyecto, nos saldrá esta ventana:
+
+
+
+
+
+4. Seleccionamos "Vamos a ello!", seguidamente llegamos a la ventana donde introduciremos los datos de nuestro proyecto, en este caso no pondremos contraseña y el nombre de usuario será root:
+
+
+
+
+
+5. Empezamos con la instalación:
+
+
+
+
+
+6. 
