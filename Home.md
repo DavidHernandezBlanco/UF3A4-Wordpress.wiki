@@ -96,25 +96,46 @@ UF3A4-WordPress
 2. Antes de todo hay que iniciar XAMPP, copiar la carpeta descomprimida donde hemos instalado XAMPP anteriormente y pegarla en htdocs:
 
 
-
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/WordPress2.PNG)
 
 
 3. Una vez pegada la carpeta escribimos en nuestro navegador localhost/wordpress, que es el nombre del proyecto, nos saldrá esta ventana:
 
 
-
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/WordPress3.PNG)
 
 
 4. Seleccionamos "Vamos a ello!", seguidamente llegamos a la ventana donde introduciremos los datos de nuestro proyecto, en este caso no pondremos contraseña y el nombre de usuario será root:
 
 
-
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/WordPress4.PNG)
 
 
 5. Empezamos con la instalación:
 
 
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/WordPress5.PNG)
 
 
+6. En este punto debemos escribir la información previa donde introduciremos el nombre del sitio y el nombre de usuario que lo llamaremos "admin", también la contraseña y nuestro correo, una vez hecho esto, le damos a "Instalar Wordpress":
 
-6. 
+
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/WordPress6.PNG)
+
+
+7. Ya hemos instalado WordPress, continuamos y seleccionamos "Acceder" para introducir nuestra contraseña y nombre de usuario:
+
+
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/WordPress7.PNG)
+
+
+8. Introducimos el nombre de usuario o correo electrónico que hemos puesto anteriormente junto a la contraseña:
+
+
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/WordPress8.PNG)
+
+
+9. Por último accedemos y nos redirige a nuestro escritorio de WordPress donde ya puedes comenzar a utilizar este servicio:
+
+
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/WordPress9.PNG)
