@@ -1,4 +1,11 @@
 UF3A4-WordPress
+
+**Requerimientos:
+Apache: Servicio de HTTP
+PHP v7.4+
+MySQL v5.6+ o MariaDB v10.1+
+Mod_Rewrite o similar para URL amigables.
+
 * Instalar XAMPP:
 
 **1. Descargamos desde la página oficial y accedemos al instalador:**
