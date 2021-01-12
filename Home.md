@@ -8,7 +8,7 @@ Mod_Rewrite o similar para URL amigables.
 
 Identificación de las versiones utilizadas de los elementos involucrados:
 XAMPP para Windows 8.0.0 (PHP 8.0.0):
-
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Xampp.PNG)
 
 * Instalar XAMPP:
 
