@@ -1,6 +1,7 @@
 UF3A4-WordPress
 
 Requerimientos necesarios para instalar un gestor de archivos:
+
 Apache: Servicio de HTTP
 PHP v7.4+
 MySQL v5.6+ o MariaDB v10.1+
