@@ -68,7 +68,7 @@ Role, WordPress:
 - Comentarios moderados.
 
 
- - Instalar XAMPP:
+**Instalar XAMPP:**
 
 **1. Descargamos desde la página oficial y accedemos al instalador:**
 
