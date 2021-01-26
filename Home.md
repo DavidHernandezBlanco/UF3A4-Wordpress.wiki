@@ -54,6 +54,20 @@ Navegador--> localhost--> phpMyAdmin
 Es una herramienta que se ofrece desde los paneles de control, con la que podemos manejar y administrar nuestras bases de datos MySQL.
 
 
+Widget, Wordpress Widget:
+Son una parte de WordPress que realiza una función específica: Agregar contenido y estructura adicional en el documento.
+
+
+Role, WordPress:
+- Leer entradas.
+- Escribir y editar mensajes.
+- Publicar entradas.
+- Instalar plugins.
+- Eliminar temas.
+- Crear usuarios.
+- Comentarios moderados.
+
+
 * Instalar XAMPP:
 
 **1. Descargamos desde la página oficial y accedemos al instalador:**
