@@ -43,7 +43,8 @@ C:/XAMPP/php.
 
 phpMyAdmin, ruta de acceso:
 
-Navegador--> localhost--> phpMyAdmin
+Navegador--> localhost--> phpMyAdmin````
+
 
 
 * Instalar XAMPP:
