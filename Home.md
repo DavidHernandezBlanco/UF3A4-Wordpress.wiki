@@ -35,6 +35,7 @@ http://localhost/phpmyadmin/
 htdocs, ruta de acceso:
 
 C:/XAMPP/htdocs.
+
 Es una carpeta donde guardaremos todos los archivos y sitios que hagamos utilizando PHP. También tiene algunos archivos y subcarpetas que se han creado al instalar XAMPP.
 
 Database de la aplicación, ruta de acceso:
@@ -45,16 +46,19 @@ http://localhost/phpmyadmin/server_databases.php
 PHP de la aplicación, ruta de acceso:
 
 C:/XAMPP/php.
+
 Es un lenguaje de código abierto muy popular especialmente para el desarrollo web y que puede ser incrustado en HTMP.
 
 
 phpMyAdmin, ruta de acceso:
 
 Navegador--> localhost--> phpMyAdmin
+
 Es una herramienta que se ofrece desde los paneles de control, con la que podemos manejar y administrar nuestras bases de datos MySQL.
 
 
 Widget, Wordpress Widget:
+
 Son una parte de WordPress que realiza una función específica: Agregar contenido y estructura adicional en el documento.
 
 
