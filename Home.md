@@ -19,7 +19,7 @@ XAMPP para Windows 10 (PHP 8.0.0):
 
 Wordpress para Windows 10 (WordPress 5.6).
 
-
+![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/wordpresss.PNG)
 
 
 Back end de la aplicación, ruta de acceso:
