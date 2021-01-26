@@ -15,6 +15,31 @@ Identificación de las versiones utilizadas de los elementos involucrados:
 XAMPP para Windows 8.0.0 (PHP 8.0.0):
 ![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Xampp.PNG)
 
+
+Back end de la aplicación, ruta de acceso:
+https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/wiki/Home/_edit
+
+
+Front end de la aplicación, ruta de acceso:
+https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/wiki
+
+
+htdocs, ruta de acceso:
+C:/XAMPP/htdocs.
+
+
+Database de la aplicación, ruta de acceso:
+http://localhost/phpmyadmin/server_databases.php
+
+
+PHP de la aplicación, ruta de acceso:
+C:/XAMPP/php.
+
+
+phpMyAdmin, ruta de acceso:
+Navegador--> localhost--> phpMyAdmin
+
+
 * Instalar XAMPP:
 
 **1. Descargamos desde la página oficial y accedemos al instalador:**
