@@ -13,6 +13,7 @@ Mod_Rewrite o similar para URL amigables.
 
 Identificación de las versiones utilizadas de los elementos involucrados:
 XAMPP para Windows 8.0.0 (PHP 8.0.0):
+
 ![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/Xampp.PNG)
 
 
@@ -43,7 +44,7 @@ C:/XAMPP/php.
 
 phpMyAdmin, ruta de acceso:
 
-Navegador--> localhost--> phpMyAdmin````
+Navegador--> localhost--> phpMyAdmin
 
 
 
