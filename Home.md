@@ -181,3 +181,5 @@ Widget, WordPress Widgets: Es un elemento de una interfaz gráfica de usuario qu
 
 
 ![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/WordPress9.PNG)
+
+FIN!
