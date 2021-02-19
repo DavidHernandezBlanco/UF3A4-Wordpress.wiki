@@ -22,55 +22,23 @@ Wordpress para Windows 10 (WordPress 5.6).
 ![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/wordpresss.PNG)
 
 
-Back end de la aplicación, ruta de acceso:
+Back end: Es la parte que ve el programador, con todo escrito en un lenguaje difícil de comprender para el usuario promedio. En el caso de WordPress seria el wp-admin de WordPress (http://localhost/wordpress/wp-admin/).
 
-http://localhost/phpmyadmin/db_sql.php?db=phpmyadmin
+Front end: Es la parte que ve el cliente/usuario de la pagina, todo más estético y comprensible para este. En el caso de WordPress es la pagina en si que estamos creando (http://localhost/wordpress/).
 
+Database: Es donde se almacena los datos en colección organizada de datos a los que se accede electrónicamente desde un sistema informático. En este caso estaría en phpMyAdmin (http://localhost/phpmyadmin/db_structure.php?server=1&db=wordpress).
 
-Front end de la aplicación, ruta de acceso:
+htdocs: donde se almacena localmente los datos sobre WordPress. Se encuentra en la carpeta de XAMPP, en el disco que la hayamos instalado (C:\xampp\htdocs).
 
-http://localhost/phpmyadmin/
+PHP: Es un lenguaje de scripting del lado del servidor que está incrustado en HTML. La mayor parte del núcleo del software de WordPress está escrito en PHP.
 
+phpMyAdmin: Es una herramienta para administrar MySQL a través de un navegador web. En el caso de WordPress nos permite crear con comodidad una base de datos para nuetro WordPress (http://localhost/phpmyadmin/index.php).
 
-htdocs, ruta de acceso:
+Role: Es el control que tiene un usuario respecto a WordPress. Dependiendo del rol se tiene un usuario puede modificar más o no puede según el nivel que tenga.
 
-C:/XAMPP/htdocs.
+Servidor Web: Apache, por ejemplo, es un programa que utiliza HTTP para servir los archivos que forman páginas Web a los usuarios, en respuesta a sus solicitudes, que son reenviados por los clientes HTTP de sus ordenadores.
 
-Es una carpeta donde guardaremos todos los archivos y sitios que hagamos utilizando PHP. También tiene algunos archivos y subcarpetas que se han creado al instalar XAMPP.
-
-Database de la aplicación, ruta de acceso:
-
-http://localhost/phpmyadmin/server_databases.php
-
-
-PHP de la aplicación, ruta de acceso:
-
-C:/XAMPP/php.
-
-Es un lenguaje de código abierto muy popular especialmente para el desarrollo web y que puede ser incrustado en HTMP.
-
-
-phpMyAdmin, ruta de acceso:
-
-Navegador--> localhost--> phpMyAdmin
-
-Es una herramienta que se ofrece desde los paneles de control, con la que podemos manejar y administrar nuestras bases de datos MySQL.
-
-
-Widget, Wordpress Widget:
-
-Son una parte de WordPress que realiza una función específica: Agregar contenido y estructura adicional en el documento.
-
-
-Role, WordPress:
-- Leer entradas.
-- Escribir y editar mensajes.
-- Publicar entradas.
-- Instalar plugins.
-- Eliminar temas.
-- Crear usuarios.
-- Comentarios moderados.
-
+Widget, WordPress Widgets: Es un elemento de una interfaz gráfica de usuario que muestra información o proporciona una forma específica para que un usuario interactúe con una aplicación. En WordPress, los widgets son bloques de contenido que puede agregar a las barras laterales, pies de página y otras áreas de su sitio para proporcionar una manera simple y fácil para que los usuarios de WordPress controlen el diseño y el contenido de su sitio sin tener que codificar.
 
 **Instalar XAMPP:**
 
