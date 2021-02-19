@@ -21,6 +21,7 @@ Wordpress para Windows 10 (WordPress 5.6).
 
 ![](https://github.com/DavidHernandezBlanco/UF3A4-Wordpress/blob/main/wordpresss.PNG)
 
+Glosario:
 
 Back end: Es la parte que ve el programador, con todo escrito en un lenguaje difícil de comprender para el usuario promedio. En el caso de WordPress seria el wp-admin de WordPress (http://localhost/wordpress/wp-admin/).
 
